@@ -1,5 +1,5 @@
 User-Agent: *
 Allow: /
-Disallow: /admin
+Disallow: /admin/
 
-Sitemap: https://brolibolobo.github.io/sitemap.xml
+Sitemap: https://annuaire-ramoneurs.fr/sitemap.xml
