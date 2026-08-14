@@ -2,7 +2,4 @@ User-Agent: *
 Allow: /
 Disallow: /admin/
 
-User-Agent: *
-Disallow: /mise-en-avant/
-
 Sitemap: https://annuaire-ramoneurs.fr/sitemap.xml
